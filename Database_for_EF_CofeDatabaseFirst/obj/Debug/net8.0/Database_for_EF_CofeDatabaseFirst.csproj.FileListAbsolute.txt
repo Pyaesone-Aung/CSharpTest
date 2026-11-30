@@ -1,0 +1,15 @@
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.deps.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.runtimeconfig.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.csproj.AssemblyReference.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.AssemblyInfoInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.AssemblyInfo.cs
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.csproj.CoreCompileInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\refint\Database_for_EF_CofeDatabaseFirst.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database_for_EF_CofeDatabaseFirst.genruntimeconfig.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\ref\Database_for_EF_CofeDatabaseFirst.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\Database.6B2DDFDA.Up2Date

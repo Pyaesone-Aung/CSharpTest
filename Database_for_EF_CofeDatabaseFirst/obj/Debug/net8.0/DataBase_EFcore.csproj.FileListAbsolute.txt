@@ -1,0 +1,15 @@
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_EFcore.deps.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_EFcore.runtimeconfig.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_EFcore.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_EFcore.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.csproj.AssemblyReference.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.AssemblyInfoInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.AssemblyInfo.cs
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.csproj.CoreCompileInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\refint\DataBase_EFcore.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_EFcore.genruntimeconfig.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\ref\DataBase_EFcore.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase.36314F3B.Up2Date

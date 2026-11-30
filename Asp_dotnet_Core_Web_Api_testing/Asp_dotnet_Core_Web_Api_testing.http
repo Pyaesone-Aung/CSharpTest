@@ -1,0 +1,6 @@
+@Asp_dotnet_Core_Web_Api_testing_HostAddress = http://localhost:5282
+
+GET {{Asp_dotnet_Core_Web_Api_testing_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/LayerArchitecture/">
+    <File Path="readme.md" />
+    <Project Path="Database_layer(EFcoreDbFirst)/DataAccessLayer.EFcoreDbFirst.csproj" Id="4c4809be-51a7-459c-b979-06c475ed808c" />
+    <Project Path="Domain(DAL+BLL)/Domain.ServiceLayer.csproj" Id="b55b4d05-a7fb-4823-95cf-f78e3ed507c7" />
+    <Project Path="Presentataion_layer(webApi)/Presentataion_layer.WebApi.csproj" Id="a02a5819-f0ee-40c7-bd7a-231e1e151c0f" />
+  </Folder>
+  <Project Path="ADOdotNetTesting/ADOdotNetTesting.csproj" Id="ef2358b8-5224-405d-ba3d-40df0e166367" />
+  <Project Path="Asp_dotnte_Web_Api_Test/Asp_dotnte_Web_Api_Test.csproj" Id="1e0bf6b9-b275-4870-a9c6-02e314185549" />
+  <Project Path="BasicTesting/BasicTesting.csproj" Id="1c064dad-f9b2-4e1e-9446-d06400ccb179" />
+  <Project Path="Console_Thatusing_API_HttpClient/Console_Thatusing_API_Testing.csproj" Id="a055663f-9940-4bda-9a6e-63a6a9890702" />
+  <Project Path="DapperTesting/DapperTesting.csproj" Id="6d79c90d-d5c2-4e75-a3d1-70065eff6b8a" />
+  <Project Path="Database_EFcore_DBFirst/Database_EFcore_DBFirst.csproj" Id="9b75441f-2756-4977-b072-2041ff3bd7c6" />
+  <Project Path="EF_CoreDbFirstTesting/EF_CoreDbFirstTesting.csproj" Id="efd375dc-a0c5-4343-935a-1fdd2d224dc3" />
+  <Project Path="EF_CoreModelFirstTesting/EF_CoreModelFirstTesting.csproj" Id="c515886c-b6db-437d-8e16-b6397f27cfcc" />
+</Solution>

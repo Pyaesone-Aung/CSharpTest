@@ -1,0 +1,15 @@
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\bin\Debug\net8.0\InhertanceTesting.exe
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\bin\Debug\net8.0\InhertanceTesting.deps.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\bin\Debug\net8.0\InhertanceTesting.runtimeconfig.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\bin\Debug\net8.0\InhertanceTesting.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\bin\Debug\net8.0\InhertanceTesting.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.AssemblyInfoInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.AssemblyInfo.cs
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.csproj.CoreCompileInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.sourcelink.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\refint\InhertanceTesting.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\InhertanceTesting.genruntimeconfig.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\InhertanceTesting\obj\Debug\net8.0\ref\InhertanceTesting.dll

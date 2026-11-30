@@ -1,0 +1,15 @@
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_Layer(EFcore).deps.json
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_Layer(EFcore).runtimeconfig.json
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_Layer(EFcore).dll
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\bin\Debug\net8.0\DataBase_Layer(EFcore).pdb
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).csproj.AssemblyReference.cache
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).AssemblyInfoInputs.cache
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).AssemblyInfo.cs
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).csproj.CoreCompileInputs.cache
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).dll
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\refint\DataBase_Layer(EFcore).dll
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).pdb
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase_Layer(EFcore).genruntimeconfig.cache
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\ref\DataBase_Layer(EFcore).dll
+D:\C_Sharp\Coding\Csharp_Basic_To_Adva\Database_for_EF_CofeDatabaseFirst\obj\Debug\net8.0\DataBase.07DFCD8F.Up2Date

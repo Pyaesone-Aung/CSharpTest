@@ -1,0 +1,6 @@
+@Asp_dotnte_Web_Api_Test_HostAddress = http://localhost:5148
+
+GET {{Asp_dotnte_Web_Api_Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

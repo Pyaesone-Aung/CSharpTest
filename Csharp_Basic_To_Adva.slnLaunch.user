@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "HttpClient",
+    "Projects": [
+      {
+        "Path": "Asp_dotnet_Core_Web_Api_testing\\Asp_dotnet_Core_Web_Api_testing.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "Console_Thatusing_API_HttpClient\\Console_Thatusing_API_Testing.csproj",
+        "Action": "Start",
+        "DebugTarget": "Console_Thatusing_API_HttpClient"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\bin\Debug\net8.0\Domain.ServiceLayer.deps.json
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\bin\Debug\net8.0\Domain.ServiceLayer.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\bin\Debug\net8.0\Domain.ServiceLayer.pdb
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\bin\Debug\net8.0\DataAccessLayer.EFcoreDbFirst.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\bin\Debug\net8.0\DataAccessLayer.EFcoreDbFirst.pdb
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.csproj.AssemblyReference.cache
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.AssemblyInfoInputs.cache
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.AssemblyInfo.cs
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.csproj.CoreCompileInputs.cache
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.S.6DE737C9.Up2Date
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\refint\Domain.ServiceLayer.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\Domain.ServiceLayer.pdb
+D:\C_Sharp\Csharp_Basic_To_Adva\Domain(DAL+BLL)\obj\Debug\net8.0\ref\Domain.ServiceLayer.dll

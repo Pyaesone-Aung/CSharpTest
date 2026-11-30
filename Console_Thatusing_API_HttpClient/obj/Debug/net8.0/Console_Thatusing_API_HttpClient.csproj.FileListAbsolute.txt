@@ -1,0 +1,17 @@
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\bin\Debug\net8.0\Console_Thatusing_API_HttpClient.exe
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\bin\Debug\net8.0\Console_Thatusing_API_HttpClient.deps.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\bin\Debug\net8.0\Console_Thatusing_API_HttpClient.runtimeconfig.json
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\bin\Debug\net8.0\Console_Thatusing_API_HttpClient.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\bin\Debug\net8.0\Console_Thatusing_API_HttpClient.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.AssemblyInfoInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.AssemblyInfo.cs
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.csproj.CoreCompileInputs.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_.71601DCB.Up2Date
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\refint\Console_Thatusing_API_HttpClient.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.pdb
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.genruntimeconfig.cache
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\ref\Console_Thatusing_API_HttpClient.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\C_Sharp\Coding\CSharpTesting\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_HttpClient.csproj.AssemblyReference.cache
