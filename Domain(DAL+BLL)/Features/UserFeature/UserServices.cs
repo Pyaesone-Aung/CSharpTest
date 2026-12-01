@@ -14,11 +14,11 @@ public class UserServices
 
     private readonly AppDbContext _db;
 
-    public UserServices()
+    // making DI 
+    public UserServices(AppDbContext db)
     {
-        _db = new AppDbContext();
+        _db = db;
     }
-
 
     public UserListResponseModel GetUsers(UserListRequestModel request)
     {

@@ -11,9 +11,9 @@ namespace Presentataion_layer_webApi_.Controllers
     {
         private readonly UserServices _service;
 
-        public UserController()
+        public UserController(UserServices service)
         {
-            _service = new UserServices();
+            _service = service;
         }
 
         [HttpGet]

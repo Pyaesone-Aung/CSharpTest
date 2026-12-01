@@ -1,3 +1,7 @@
+using Database_layer_EFcoreDbFirst_.AppDbContextModels;
+using Domain_DAL_BLL_.Features.UserFeature;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -7,6 +11,15 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+// AppDbContext registration for userServices DI
+builder.Services.AddDbContext<AppDbContext>(opt =>
+   {
+       opt.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
+   }
+);
+
+// UserService registration for UserController DI
+builder.Services.AddScoped<UserServices>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
