@@ -179,3 +179,4 @@ D:\C_Sharp\Csharp_Basic_To_Adva\ADOdotNetTesting\obj\Debug\net8.0\refint\ADOdotN
 D:\C_Sharp\Csharp_Basic_To_Adva\ADOdotNetTesting\obj\Debug\net8.0\ADOdotNetTesting.pdb
 D:\C_Sharp\Csharp_Basic_To_Adva\ADOdotNetTesting\obj\Debug\net8.0\ADOdotNetTesting.genruntimeconfig.cache
 D:\C_Sharp\Csharp_Basic_To_Adva\ADOdotNetTesting\obj\Debug\net8.0\ref\ADOdotNetTesting.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\ADOdotNetTesting\obj\Debug\net8.0\ADOdotNetTesting.sourcelink.json

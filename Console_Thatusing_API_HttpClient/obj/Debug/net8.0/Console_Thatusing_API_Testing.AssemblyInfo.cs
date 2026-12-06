@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Console_Thatusing_API_Testing")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1a82ffed7c8f0e898bd4bf2bd82dead0567ce2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Console_Thatusing_API_Testing")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Console_Thatusing_API_Testing")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,6 +1,7 @@
 ﻿
 using Database_layer_EFcoreDbFirst_.AppDbContextModels;
 using Domain_DAL_BLL_.Models.UserModels;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -20,12 +21,14 @@ public class UserServices
         _db = db;
     }
 
-    public UserListResponseModel GetUsers(UserListRequestModel request)
+    public async Task<UserListResponseModel> GetUsersAsync(UserListRequestModel request) // also can use like GetUsers,containing async behins it is only a naming system
     {
         try
         {
 
-            var users = _db.TblUsers.ToList();
+            var users = await _db.TblUsers
+                                 .AsNoTracking()
+                                 .ToListAsync();
             List<UserModel> userList = new List<UserModel>();
 
             foreach (var user in users)
@@ -61,13 +64,15 @@ public class UserServices
     }
 
     // api/User/edit/1 or api/User/1
-    public UserEditResponseModel GetUser(UserEditRequestModel request)
+    public async Task<UserEditResponseModel> GetUserAsync(UserEditRequestModel request)
     {
 
         try
         {
 
-            var user = _db.TblUsers.FirstOrDefault(u => u.Id == request.Id);
+            var user =  await  _db.TblUsers
+                                 .AsNoTracking()
+                                 .FirstOrDefaultAsync(u => u.Id == request.Id);
 
             if (user is null)
             {
@@ -98,7 +103,7 @@ public class UserServices
 
         }
     }
-    public UserCreateResponseModel CreateUser(UserCreateRequestModel request)
+    public async Task<UserCreateResponseModel> CreateUserAsync(UserCreateRequestModel request)
     {
         TblUser user = new TblUser
         {
@@ -106,8 +111,8 @@ public class UserServices
             Password = request.Password
         };
 
-        _db.TblUsers.Add(user);
-        _db.SaveChanges();
+        await _db.TblUsers.AddAsync(user);//Entity အသစ်ကို Change Tracker ထဲ ထည့်တယ်။
+        await _db.SaveChangesAsync();
 
         return new UserCreateResponseModel
         {
@@ -119,9 +124,11 @@ public class UserServices
 
 
     
-    public UserPatchResponseModel PatchUser( int id,UserPatchRequestModel request)
+    public async Task<UserPatchResponseModel> PatchUser( int id,UserPatchRequestModel request)
     {
-        var user = _db.TblUsers.FirstOrDefault(u => u.Id == id);
+        var user = await _db.TblUsers
+                             .AsNoTracking()
+                             .FirstOrDefaultAsync(u => u.Id == id);
         if (user is null)
         {
             return new UserPatchResponseModel
@@ -141,7 +148,8 @@ public class UserServices
             user.Password = request.Password;
         }
 
-        int result = _db.SaveChanges();
+        _db.Entry(user).State = EntityState.Modified; // AsNoTracking() သုံးထားတဲ့ Entity ကို Update လုပ်ချင်ရင် ဒီလို ပြန်လည် Track လုပ်ပေးရမယ်။
+        int result = await _db.SaveChangesAsync();
 
         return new UserPatchResponseModel
         {
@@ -155,9 +163,11 @@ public class UserServices
 
     // 
 
-    public UserDeleteResponseModel DeleteUser(UserDeleteRequestModel request)
+    public async Task<UserDeleteResponseModel> DeleteUser(UserDeleteRequestModel request)
     {
-        var user = _db.TblUsers.FirstOrDefault(u => u.Id == request.Id);
+        var user = await     _db.TblUsers
+                                 
+                                 .FirstOrDefaultAsync(u => u.Id == request.Id);
         if (user is null)
         {
             return new UserDeleteResponseModel
@@ -167,7 +177,8 @@ public class UserServices
             };
         }
         _db.TblUsers.Remove(user);
-        int result = _db.SaveChanges();
+
+        int result = await _db.SaveChangesAsync();
         return new UserDeleteResponseModel
         {
             IsSuccess = result > 0,

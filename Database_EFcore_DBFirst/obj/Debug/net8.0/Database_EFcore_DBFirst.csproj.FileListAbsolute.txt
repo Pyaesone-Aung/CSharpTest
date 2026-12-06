@@ -28,3 +28,4 @@ D:\C_Sharp\Csharp_Basic_To_Adva\Database_EFcore_DBFirst\obj\Debug\net8.0\Databas
 D:\C_Sharp\Csharp_Basic_To_Adva\Database_EFcore_DBFirst\obj\Debug\net8.0\Database_EFcore_DBFirst.genruntimeconfig.cache
 D:\C_Sharp\Csharp_Basic_To_Adva\Database_EFcore_DBFirst\obj\Debug\net8.0\ref\Database_EFcore_DBFirst.dll
 D:\C_Sharp\Csharp_Basic_To_Adva\Database_EFcore_DBFirst\obj\Debug\net8.0\Database.04C44E24.Up2Date
+D:\C_Sharp\Csharp_Basic_To_Adva\Database_EFcore_DBFirst\obj\Debug\net8.0\Database_EFcore_DBFirst.sourcelink.json

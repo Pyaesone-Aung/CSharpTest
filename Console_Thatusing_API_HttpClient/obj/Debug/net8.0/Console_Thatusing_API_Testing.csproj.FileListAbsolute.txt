@@ -32,3 +32,4 @@ D:\C_Sharp\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.
 D:\C_Sharp\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_Testing.pdb
 D:\C_Sharp\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_Testing.genruntimeconfig.cache
 D:\C_Sharp\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\ref\Console_Thatusing_API_Testing.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\Console_Thatusing_API_HttpClient\obj\Debug\net8.0\Console_Thatusing_API_Testing.sourcelink.json

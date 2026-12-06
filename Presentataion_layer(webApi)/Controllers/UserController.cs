@@ -17,9 +17,9 @@ namespace Presentataion_layer_webApi_.Controllers
         }
 
         [HttpGet]
-        public IActionResult GetUsers()
+        public async Task<IActionResult> GetUsersAsync()
         {
-            var response = _service.GetUsers(new UserListRequestModel());
+            var response = await _service.GetUsersAsync(new UserListRequestModel());
             if (response is null)
             {
                 return StatusCode(StatusCodes.Status500InternalServerError, response);
@@ -31,9 +31,9 @@ namespace Presentataion_layer_webApi_.Controllers
         // api/User/edit/1 or api/User/1
         [HttpGet("edit/{id}")]
         [HttpGet("{id}")]
-        public IActionResult GetUser([FromRoute] int id)
+        public async Task<IActionResult> GetUser([FromRoute] int id)
         {
-            var response = _service.GetUser(new UserEditRequestModel { Id = id });
+            var response = await _service.GetUserAsync(new UserEditRequestModel { Id = id });
             if (response is null)
             {
                 return NotFound(response);
@@ -43,14 +43,14 @@ namespace Presentataion_layer_webApi_.Controllers
         }
 
         [HttpPost]
-        public IActionResult CreateUser([FromBody] UserCreateRequestModel? request)
+        public async Task<IActionResult> CreateUserAsync([FromBody] UserCreateRequestModel? request)
         {
             if (request is null)
             {
                 return BadRequest("Request body is required.");
             }
 
-            var response = _service.CreateUser(request);
+            var response = await _service.CreateUserAsync(request);
             if (response is null)
             {
                 return StatusCode(StatusCodes.Status500InternalServerError, response);
@@ -62,7 +62,7 @@ namespace Presentataion_layer_webApi_.Controllers
 
 
         [HttpPatch("{id}")]
-        public IActionResult PatchUser([FromRoute] int id, [FromBody] UserPatchRequestModel? request)
+        public async Task<IActionResult> PatchUserAsync([FromRoute] int id, [FromBody] UserPatchRequestModel? request)
         {
             if (request is null)
             {
@@ -70,7 +70,7 @@ namespace Presentataion_layer_webApi_.Controllers
             }
 
             int ID = id;
-            var response = _service.PatchUser(ID, request);
+            var response = await _service.PatchUser(ID, request);
             if (response is null)
             {
                 return StatusCode(StatusCodes.Status500InternalServerError, response);
@@ -81,10 +81,10 @@ namespace Presentataion_layer_webApi_.Controllers
 
         // Delete by route id
         [HttpDelete("{id}")]
-        public IActionResult DeleteUser([FromRoute] int id)
+        public async Task<IActionResult> DeleteUserAsync([FromRoute] int id)
         {
             var deleteRequest = new UserDeleteRequestModel { Id = id };
-            var response = _service.DeleteUser(deleteRequest);
+            var response = await _service.DeleteUser(deleteRequest);
             if (response is null)
             {
                 return NotFound(response);

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DataAccessLayer.EFcoreDbFirst")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+224592e7fb9e5ec64bd1a54630bc74e1377315c2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1a82ffed7c8f0e898bd4bf2bd82dead0567ce2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("DataAccessLayer.EFcoreDbFirst")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DataAccessLayer.EFcoreDbFirst")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

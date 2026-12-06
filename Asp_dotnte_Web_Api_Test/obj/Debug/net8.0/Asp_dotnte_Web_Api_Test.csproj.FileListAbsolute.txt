@@ -89,3 +89,4 @@ D:\C_Sharp\Csharp_Basic_To_Adva\Asp_dotnte_Web_Api_Test\obj\Debug\net8.0\refint\
 D:\C_Sharp\Csharp_Basic_To_Adva\Asp_dotnte_Web_Api_Test\obj\Debug\net8.0\Asp_dotnte_Web_Api_Test.pdb
 D:\C_Sharp\Csharp_Basic_To_Adva\Asp_dotnte_Web_Api_Test\obj\Debug\net8.0\Asp_dotnte_Web_Api_Test.genruntimeconfig.cache
 D:\C_Sharp\Csharp_Basic_To_Adva\Asp_dotnte_Web_Api_Test\obj\Debug\net8.0\ref\Asp_dotnte_Web_Api_Test.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\Asp_dotnte_Web_Api_Test\obj\Debug\net8.0\Asp_dotnte_Web_Api_Test.sourcelink.json

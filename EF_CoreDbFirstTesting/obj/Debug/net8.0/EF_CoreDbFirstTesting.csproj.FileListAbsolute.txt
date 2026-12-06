@@ -211,3 +211,4 @@ D:\C_Sharp\Csharp_Basic_To_Adva\EF_CoreDbFirstTesting\obj\Debug\net8.0\refint\EF
 D:\C_Sharp\Csharp_Basic_To_Adva\EF_CoreDbFirstTesting\obj\Debug\net8.0\EF_CoreDbFirstTesting.pdb
 D:\C_Sharp\Csharp_Basic_To_Adva\EF_CoreDbFirstTesting\obj\Debug\net8.0\EF_CoreDbFirstTesting.genruntimeconfig.cache
 D:\C_Sharp\Csharp_Basic_To_Adva\EF_CoreDbFirstTesting\obj\Debug\net8.0\ref\EF_CoreDbFirstTesting.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\EF_CoreDbFirstTesting\obj\Debug\net8.0\EF_CoreDbFirstTesting.sourcelink.json

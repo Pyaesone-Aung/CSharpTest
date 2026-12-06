@@ -1,7 +1,7 @@
 [
   {
     "ContainingType": "Presentataion_layer_webApi_.Controllers.UserController",
-    "Method": "GetUsers",
+    "Method": "GetUsersAsync",
     "RelativePath": "api/User",
     "HttpMethod": "GET",
     "IsController": true,
@@ -11,7 +11,7 @@
   },
   {
     "ContainingType": "Presentataion_layer_webApi_.Controllers.UserController",
-    "Method": "CreateUser",
+    "Method": "CreateUserAsync",
     "RelativePath": "api/User",
     "HttpMethod": "POST",
     "IsController": true,
@@ -43,7 +43,7 @@
   },
   {
     "ContainingType": "Presentataion_layer_webApi_.Controllers.UserController",
-    "Method": "PatchUser",
+    "Method": "PatchUserAsync",
     "RelativePath": "api/User/{id}",
     "HttpMethod": "PATCH",
     "IsController": true,
@@ -64,7 +64,7 @@
   },
   {
     "ContainingType": "Presentataion_layer_webApi_.Controllers.UserController",
-    "Method": "DeleteUser",
+    "Method": "DeleteUserAsync",
     "RelativePath": "api/User/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,

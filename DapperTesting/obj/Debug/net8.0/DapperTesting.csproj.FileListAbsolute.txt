@@ -120,3 +120,4 @@ D:\C_Sharp\Csharp_Basic_To_Adva\DapperTesting\obj\Debug\net8.0\refint\DapperTest
 D:\C_Sharp\Csharp_Basic_To_Adva\DapperTesting\obj\Debug\net8.0\DapperTesting.pdb
 D:\C_Sharp\Csharp_Basic_To_Adva\DapperTesting\obj\Debug\net8.0\DapperTesting.genruntimeconfig.cache
 D:\C_Sharp\Csharp_Basic_To_Adva\DapperTesting\obj\Debug\net8.0\ref\DapperTesting.dll
+D:\C_Sharp\Csharp_Basic_To_Adva\DapperTesting\obj\Debug\net8.0\DapperTesting.sourcelink.json
