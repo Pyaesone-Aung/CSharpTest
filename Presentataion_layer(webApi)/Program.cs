@@ -18,7 +18,7 @@ builder.Services.AddDbContext<AppDbContext>(opt =>
    }
 );
 
-// UserService registration for UserController DI
+// UserService registration for UserController DI or add service to the container
 builder.Services.AddScoped<UserServices>();
 var app = builder.Build();
 

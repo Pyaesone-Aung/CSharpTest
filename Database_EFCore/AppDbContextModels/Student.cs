@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Database_EFCore.AppDbContextModels;
+
+public partial class Student
+{
+    public int StudentId { get; set; }
+
+    public string StudentName { get; set; } = null!;
+
+    public string FatherName { get; set; } = null!;
+
+    public string StudentNo { get; set; } = null!;
+
+    public string? Email { get; set; }
+
+    public DateOnly? DateOfBirth { get; set; }
+
+    public string? MobileNo { get; set; }
+
+    public bool IsDelete { get; set; }
+}

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EF_CoreDbFirstTesting")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1a82ffed7c8f0e898bd4bf2bd82dead0567ce2c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89a205ac372cb7908e347b4ecc7cac2a6183ee7a")]
 [assembly: System.Reflection.AssemblyProductAttribute("EF_CoreDbFirstTesting")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EF_CoreDbFirstTesting")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

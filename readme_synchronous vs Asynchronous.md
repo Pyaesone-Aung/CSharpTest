@@ -311,4 +311,8 @@ using Microsoft.EntityFrameworkCore;
 
 ---
 
+**Important rule**
+
+*The method that calls an async method(a) must use await in front of this methods(a)*
+
 

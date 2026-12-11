@@ -7,6 +7,11 @@
     <Project Path="Domain(DAL+BLL)/Domain.ServiceLayer.csproj" Id="b55b4d05-a7fb-4823-95cf-f78e3ed507c7" />
     <Project Path="Presentataion_layer(webApi)/Presentataion_layer.WebApi.csproj" Id="a02a5819-f0ee-40c7-bd7a-231e1e151c0f" />
   </Folder>
+  <Folder Name="/ModelViewController/">
+    <Project Path="Database_EFCore/Database_EFCore.csproj" Id="e4282e5a-45af-410b-b72d-7617cdc32df2" />
+    <Project Path="Domain_Services/Domain_Services.csproj" Id="c835f8ec-d62c-4578-b4d8-3c01a0b63b35" />
+    <Project Path="MVC_Testing/MVC_Testing.csproj" Id="d95b0ace-641d-40d8-a487-9354ecd12c5b" />
+  </Folder>
   <Project Path="ADOdotNetTesting/ADOdotNetTesting.csproj" Id="ef2358b8-5224-405d-ba3d-40df0e166367" />
   <Project Path="Asp_dotnte_Web_Api_Test/Asp_dotnte_Web_Api_Test.csproj" Id="1e0bf6b9-b275-4870-a9c6-02e314185549" />
   <Project Path="BasicTesting/BasicTesting.csproj" Id="1c064dad-f9b2-4e1e-9446-d06400ccb179" />

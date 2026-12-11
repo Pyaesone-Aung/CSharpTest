@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Database_EFCore.AppDbContextModels;
+
+public partial class TblTask
+{
+    public int Id { get; set; }
+
+    public string Title { get; set; } = null!;
+
+    public string? Description { get; set; }
+
+    public bool IsCompleted { get; set; }
+
+    public DateTime? DueDate { get; set; }
+
+    public DateTime? CreatedAt { get; set; }
+}

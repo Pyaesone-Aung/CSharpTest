@@ -1,0 +1,33 @@
+﻿@model UserListResponseModel   //@model	--> Use this keyword to declarate the data type that the VIEW will accept or returning object's type from controller
+@{
+    int count = 0 ;
+}
+
+<h1>User Page</h1>
+<a href="/User/Create" class="btn btn-primary">Create User</a>
+<table class="table table-responsive">
+    <thead>
+        <tr>
+            <th>Action</th>
+            <th>No.</th>
+            <th>User ID</th>
+            <th>Username</th>
+            <th>Password</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Users) //Model. --> Use this keyword to access object that delecarated by @model keyword
+        {
+            <tr>
+                <td>
+                 <a href="/User/Edit/@item.Id" class="btn btn-secondary">Edit</a>
+                 <a href="/User/Delete/@item.Id" class="btn btn-danger">Delete</a>
+                </td>
+                <td>@(++count)</td>
+                <td>@item.Id</td>
+                <td>@item.Username</td>
+                <td>@item.Password</td>
+            </tr>
+        }
+    </tbody>
+</table>
