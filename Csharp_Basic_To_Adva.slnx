@@ -11,6 +11,7 @@
     <Project Path="Database_EFCore/Database_EFCore.csproj" Id="e4282e5a-45af-410b-b72d-7617cdc32df2" />
     <Project Path="Domain_Services/Domain_Services.csproj" Id="c835f8ec-d62c-4578-b4d8-3c01a0b63b35" />
     <Project Path="MVC_Testing/MVC_Testing.csproj" Id="d95b0ace-641d-40d8-a487-9354ecd12c5b" />
+    <Project Path="MVC_Testing2.0_UsingAjax/MVC_Testing2.0_UsingAjax.csproj" Id="2fea1f19-1496-456a-9dad-d7f127e0356a" />
   </Folder>
   <Project Path="ADOdotNetTesting/ADOdotNetTesting.csproj" Id="ef2358b8-5224-405d-ba3d-40df0e166367" />
   <Project Path="Asp_dotnte_Web_Api_Test/Asp_dotnte_Web_Api_Test.csproj" Id="1e0bf6b9-b275-4870-a9c6-02e314185549" />

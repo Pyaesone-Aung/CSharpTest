@@ -1,0 +1,82 @@
+﻿@{
+    ViewData["Title"] = "User List";
+    int count = 0;
+}
+
+<h1>User List</h1>
+
+<a href="/User/Create" class="btn btn-primary">Add User</a>
+
+<table class="table table-responsive">
+    <thead>
+        <tr>
+            <th>Action</th>
+            <th>No.</th>
+            <th>User ID</th>
+            <th>Username</th>
+            <th>Password</th>
+        </tr>
+    </thead>
+    <tbody id="userTableBody">
+    </tbody>
+</table>
+@section Scripts {
+    <script>
+        loadData();
+
+        function loadData() {
+            $.ajax({
+                type: "GET",
+                url: '/User/GetUsers',
+                success: function(data) {
+                    console.log({ data });
+
+                    for (var i = 0; i < data.Users.length; i++) {
+                        var item = data.Users[i];
+                        var row = '<tr>' +
+                            '<td>' +
+                            '<a href="/User/Edit/' + item.Id + '" class="btn btn-sm btn-outline-warning">Edit</a> ' +
+                            '<button' + item.Id + `" type="button" onclick="deleteUser('${item.Id}')" class="btn btn-sm btn-outline-danger">Delete</button>` +
+                            '</td>' +
+                            '<td>' + (i + 1) + '</td>' +
+                            '<td>' + item.Id + '</td>' +
+                            '<td>' + item.Username + '</td>' +
+                            '<td>' + item.Password + '</td>' +
+                            '</tr>';
+                        $('#userTableBody').append(row);
+                    }
+                },
+                error: function(xhr, status, error) {
+                    alert("Error: " + xhr.responseText);
+                }
+            });
+        }
+
+     function deleteUser(id) {
+    console.log({ id });
+
+    const confirmResult = confirm("Are you sure want to delete?");
+
+    if (!confirmResult) return;
+
+    $.ajax({
+        type: "POST",
+        url: '/User/Delete/' + id,// in this case id is the name of delteUser function parameter and it is passed to Delete method of UserController
+     
+        success: function(response) {
+            console.log({ response });
+            alert(response.Message);
+
+            if (!response.IsSuccess) {
+                return;
+            }
+
+            window.location.href = '/User';
+        },
+        error: function(xhr, status, error) {
+            alert("Error: " + xhr.responseText);
+        }
+    });
+}
+</script>
+}
