@@ -18,6 +18,7 @@ namespace MVC_Testing.Controllers
         [ActionName("Index")]
         public async Task<IActionResult> GetUsers()
         {
+            ViewData["Message"]= "Querying Users Successfully";//data passing technique from controller to view using ViewData
             var model =await service.GetUsersAsync(new UserListRequestModel());
             return View("GetUsers", model);// GetUsers is the name of the view file(GetUsers.cshtml)
         }
@@ -26,7 +27,9 @@ namespace MVC_Testing.Controllers
         [ActionName("Create")]
         public IActionResult CreateUser()
         {
+            TempData["Message"] = "Creating User Successfully";//data passing technique from controller to view using TempData"
             return View("CreateUsers");
+
         }
         [HttpPost]
         [ActionName("Save")]
