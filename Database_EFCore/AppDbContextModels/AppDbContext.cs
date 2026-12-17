@@ -19,6 +19,8 @@ public partial class AppDbContext : DbContext
 
     public virtual DbSet<Student> Students { get; set; }
 
+    public virtual DbSet<TblSale> TblSales { get; set; }
+
     public virtual DbSet<TblStaff> TblStaffs { get; set; }
 
     public virtual DbSet<TblStudent> TblStudents { get; set; }
@@ -29,7 +31,9 @@ public partial class AppDbContext : DbContext
 
     public virtual DbSet<User> Users { get; set; }
 
-    
+   
+
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Stafftable>(entity =>
@@ -55,6 +59,21 @@ public partial class AppDbContext : DbContext
                 .IsUnicode(false);
             entity.Property(e => e.StudentName).HasMaxLength(100);
             entity.Property(e => e.StudentNo).HasMaxLength(50);
+        });
+
+        modelBuilder.Entity<TblSale>(entity =>
+        {
+            entity.HasKey(e => e.SaleId).HasName("PK__Tbl_Sale__1EE3C3FFD0F36CAE");
+
+            entity.ToTable("Tbl_Sales");
+
+            entity.Property(e => e.Category)
+                .HasMaxLength(50)
+                .IsUnicode(false);
+            entity.Property(e => e.ProductName)
+                .HasMaxLength(100)
+                .IsUnicode(false);
+            entity.Property(e => e.TotalAmount).HasColumnType("decimal(10, 2)");
         });
 
         modelBuilder.Entity<TblStaff>(entity =>

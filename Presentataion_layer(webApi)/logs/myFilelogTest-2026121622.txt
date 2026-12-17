@@ -1,0 +1,69 @@
+2026-12-16 22:30:33.907 -08:00 [INF] Starting web application
+2026-12-16 22:30:35.130 -08:00 [INF] Now listening on: https://localhost:7091
+2026-12-16 22:30:35.138 -08:00 [INF] Now listening on: http://localhost:5152
+2026-12-16 22:30:35.301 -08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-16 22:30:35.303 -08:00 [INF] Hosting environment: Development
+2026-12-16 22:30:35.304 -08:00 [INF] Content root path: D:\C_Sharp\Csharp_Basic_To_Adva\Presentataion_layer(webApi)
+2026-12-16 22:30:36.257 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/index.html - null null
+2026-12-16 22:30:36.765 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_vs/browserLink - null null
+2026-12-16 22:30:36.765 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-16 22:30:36.789 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/index.html - 200 null text/html;charset=utf-8 544.9783ms
+2026-12-16 22:30:36.823 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 57.4018ms
+2026-12-16 22:30:36.886 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_vs/browserLink - 200 null text/javascript; charset=UTF-8 121.45ms
+2026-12-16 22:30:36.931 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - null null
+2026-12-16 22:30:36.960 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.1428ms
+2026-12-16 22:30:40.865 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/index.html - null null
+2026-12-16 22:30:40.886 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/index.html - 200 null text/html;charset=utf-8 21.1115ms
+2026-12-16 22:30:40.943 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_vs/browserLink - null null
+2026-12-16 22:30:40.945 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-16 22:30:40.973 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 30.367ms
+2026-12-16 22:30:41.003 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_vs/browserLink - 200 null text/javascript; charset=UTF-8 60.5298ms
+2026-12-16 22:30:41.093 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - null null
+2026-12-16 22:30:41.148 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 55.3228ms
+2026-12-16 22:30:49.405 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/api/User - null null
+2026-12-16 22:30:49.423 -08:00 [INF] Executing endpoint 'Presentataion_layer_webApi_.Controllers.UserController.GetUsersAsync (Presentataion_layer.WebApi)'
+2026-12-16 22:30:49.478 -08:00 [INF] Route matched with {action = "GetUsers", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUsersAsync() on controller Presentataion_layer_webApi_.Controllers.UserController (Presentataion_layer.WebApi).
+2026-12-16 22:30:49.837 -08:00 [INF] GetUsersAsync() => Fetching all users
+2026-12-16 22:30:52.083 -08:00 [INF] Executed DbCommand (80ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[Password], [t].[UserName]
+FROM [Tbl_Users] AS [t]
+2026-12-16 22:30:52.140 -08:00 [INF] GetUsersAsync() => Fetching all users successfully
+2026-12-16 22:30:52.157 -08:00 [INF] Executing OkObjectResult, writing value of type 'Domain_DAL_BLL_.Models.UserModels.UserListResponseModel'.
+2026-12-16 22:30:52.184 -08:00 [INF] Executed action Presentataion_layer_webApi_.Controllers.UserController.GetUsersAsync (Presentataion_layer.WebApi) in 2694.0814ms
+2026-12-16 22:30:52.187 -08:00 [INF] Executed endpoint 'Presentataion_layer_webApi_.Controllers.UserController.GetUsersAsync (Presentataion_layer.WebApi)'
+2026-12-16 22:30:52.211 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/api/User - 200 null application/json; charset=utf-8 2806.145ms
+2026-12-16 22:44:18.508 -08:00 [INF] Starting web application
+2026-12-16 22:44:20.655 -08:00 [INF] Now listening on: https://localhost:7091
+2026-12-16 22:44:20.660 -08:00 [INF] Now listening on: http://localhost:5152
+2026-12-16 22:44:20.877 -08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-16 22:44:20.881 -08:00 [INF] Hosting environment: Development
+2026-12-16 22:44:20.883 -08:00 [INF] Content root path: D:\C_Sharp\Csharp_Basic_To_Adva\Presentataion_layer(webApi)
+2026-12-16 22:44:21.940 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/index.html - null null
+2026-12-16 22:44:23.130 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-16 22:44:23.130 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_vs/browserLink - null null
+2026-12-16 22:44:23.177 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/index.html - 200 null text/html;charset=utf-8 1255.0426ms
+2026-12-16 22:44:23.179 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 49.504ms
+2026-12-16 22:44:23.316 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_vs/browserLink - 200 null text/javascript; charset=UTF-8 187.4397ms
+2026-12-16 22:44:23.378 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - null null
+2026-12-16 22:44:23.420 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 43.0758ms
+2026-12-16 22:44:42.258 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/index.html - null null
+2026-12-16 22:44:42.280 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/index.html - 200 null text/html;charset=utf-8 22.4991ms
+2026-12-16 22:44:42.358 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_vs/browserLink - null null
+2026-12-16 22:44:42.359 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-16 22:44:42.375 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 17.2673ms
+2026-12-16 22:44:42.417 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.8689ms
+2026-12-16 22:44:42.811 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - null null
+2026-12-16 22:44:42.848 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 37.9815ms
+2026-12-16 22:44:49.548 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/api/User - null null
+2026-12-16 22:44:49.591 -08:00 [INF] Executing endpoint 'Presentataion_layer_webApi_.Controllers.UserController.GetUsersAsync (Presentataion_layer.WebApi)'
+2026-12-16 22:44:49.654 -08:00 [INF] Route matched with {action = "GetUsers", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUsersAsync() on controller Presentataion_layer_webApi_.Controllers.UserController (Presentataion_layer.WebApi).
+2026-12-16 22:44:49.984 -08:00 [INF] GetUsersAsync() => Fetching all users
+2026-12-16 22:44:51.584 -08:00 [INF] Executed DbCommand (42ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[Password], [t].[UserName]
+FROM [Tbl_Users] AS [t]
+2026-12-16 22:44:51.631 -08:00 [INF] GetUsersAsync() => Fetching all users successfully
+2026-12-16 22:44:51.654 -08:00 [INF] Executing OkObjectResult, writing value of type 'Domain_DAL_BLL_.Models.UserModels.UserListResponseModel'.
+2026-12-16 22:44:51.680 -08:00 [INF] Executed action Presentataion_layer_webApi_.Controllers.UserController.GetUsersAsync (Presentataion_layer.WebApi) in 2015.1691ms
+2026-12-16 22:44:51.684 -08:00 [INF] Executed endpoint 'Presentataion_layer_webApi_.Controllers.UserController.GetUsersAsync (Presentataion_layer.WebApi)'
+2026-12-16 22:44:51.704 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/api/User - 200 null application/json; charset=utf-8 2156.9982ms
+2026-12-16 22:46:45.513 -08:00 [INF] Starting web application

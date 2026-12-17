@@ -1,8 +1,59 @@
-﻿@{
+﻿@using Newtonsoft.Json;
+@{
     ViewData["Title"] = "Home Page";
+
+    List<String> label = ViewData["label"] as List<String> ?? new List<String> { };
+    List<int?> data = ViewData["data"] as List<int?> ?? new List<int?> { };
 }
 
 <div class="text-center">
     <h1 class="display-4">Welcome</h1>
     <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
 </div>
+
+<div id="chart"></div>
+
+@section Scripts {
+    <script>
+        var options = {
+            series: @Html.Raw(JsonConvert.SerializeObject(data)), 
+            chart: {
+                width: 1000,
+                type: 'pie',
+            },
+            labels: @Html.Raw(JsonConvert.SerializeObject(label)), 
+            title: {
+                text: 'Website Traffic by Source',
+                align: 'center',
+            },
+            legend: {
+                show: false,
+            },
+            plotOptions: {
+                pie: {
+                    dataLabels: {
+                        external: {
+                            show: true,
+                        },
+                    },
+                },
+            },
+            responsive: [
+                {
+                    breakpoint: 480,
+                    options: {
+                        chart: {
+                            width: 500,
+                        },
+                    },
+                },
+            ],
+        }
+
+        var chart = new ApexCharts(document.querySelector('#chart'), options)
+        chart.render()
+    </script>
+}
+
+
+

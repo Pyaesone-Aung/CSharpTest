@@ -1,0 +1,22 @@
+2026-12-16 22:29:53.758 -08:00 [INF] Starting web application
+2026-12-16 22:29:55.659 -08:00 [INF] Now listening on: https://localhost:7091
+2026-12-16 22:29:55.666 -08:00 [INF] Now listening on: http://localhost:5152
+2026-12-16 22:29:55.829 -08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-16 22:29:55.832 -08:00 [INF] Hosting environment: Development
+2026-12-16 22:29:55.834 -08:00 [INF] Content root path: D:\C_Sharp\Csharp_Basic_To_Adva\Presentataion_layer(webApi)
+2026-12-16 22:29:56.983 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/index.html - null null
+2026-12-16 22:29:57.688 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/index.html - 200 null text/html;charset=utf-8 733.5227ms
+2026-12-16 22:29:57.693 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-16 22:29:57.695 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_vs/browserLink - null null
+2026-12-16 22:29:57.746 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 53.777ms
+2026-12-16 22:29:57.827 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_vs/browserLink - 200 null text/javascript; charset=UTF-8 133.5343ms
+2026-12-16 22:29:57.897 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - null null
+2026-12-16 22:29:57.938 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 49.8193ms
+2026-12-16 22:30:02.658 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/index.html - null null
+2026-12-16 22:30:02.677 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/index.html - 200 null text/html;charset=utf-8 19.2312ms
+2026-12-16 22:30:02.868 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_vs/browserLink - null null
+2026-12-16 22:30:02.870 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-16 22:30:02.887 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 17.6243ms
+2026-12-16 22:30:02.905 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.8813ms
+2026-12-16 22:30:03.143 -08:00 [INF] Request starting HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - null null
+2026-12-16 22:30:03.224 -08:00 [INF] Request finished HTTP/2 GET https://localhost:7091/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 82.195ms

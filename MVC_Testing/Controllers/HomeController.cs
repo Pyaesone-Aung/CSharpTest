@@ -1,3 +1,5 @@
+using Domain_Services.Features.SaleFeature;
+using Domain_Services.Models.SaleModels;
 using Microsoft.AspNetCore.Mvc;
 using MVC_Testing.Models;
 using System.Diagnostics;
@@ -7,14 +9,22 @@ namespace MVC_Testing.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
+        private readonly SaleService _saleService;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(ILogger<HomeController> logger, SaleService saleService)
         {
             _logger = logger;
+            _saleService = saleService;
         }
 
-        public IActionResult Index()
+        public async Task<IActionResult> Index(SaleListRequestModel request)
         {
+            var model =await  _saleService.GetSalesAsync(request);
+            List<String> label = model.Sales.Select(x => x.ProductName).ToList();
+            List<int?>data=model.Sales.Select(x => x.Quantity).ToList();
+            ViewData["label"] = label;
+            ViewData["data"] =data;
+
             return View();
         }
 

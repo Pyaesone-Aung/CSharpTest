@@ -10,22 +10,36 @@ namespace Presentataion_layer_webApi_.Controllers
     public class UserController : ControllerBase
     {
         private readonly UserServices _service;
+        private readonly ILogger<UserServices> _logger;
 
-        public UserController(UserServices service)
+        public UserController(UserServices service, ILogger<UserServices> logger)
         {
             _service = service;
+            _logger = logger;
         }
 
         [HttpGet]
         public async Task<IActionResult> GetUsersAsync()
         {
+            _logger.LogInformation("GetUsersAsync() => Fetching all users");// making log
+
             var response = await _service.GetUsersAsync(new UserListRequestModel());
             if (response is null)
             {
+                _logger.LogWarning("GetUsersAsync() => Fetching fail");
                 return StatusCode(StatusCodes.Status500InternalServerError, response);
+                
             }
 
-            return response.IsSuccess ? Ok(response) : BadRequest(response);
+            if(response.IsSuccess)
+            {
+                _logger.LogInformation("GetUsersAsync() => Fetching all users successfully");
+                return Ok(response);
+            }
+
+            _logger.LogWarning("GetUsersAsync() => Fetching fail");
+            return StatusCode(StatusCodes.Status500InternalServerError, response);
+
         }
 
         // api/User/edit/1 or api/User/1

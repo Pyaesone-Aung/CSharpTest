@@ -1,4 +1,5 @@
 using Database_EFCore.AppDbContextModels;
+using Domain_Services.Features.SaleFeature;
 using Domain_Services.Features.UserFeature;
 using Microsoft.EntityFrameworkCore;
 
@@ -16,6 +17,9 @@ builder.Services.AddDbContext<AppDbContext>(opt =>
 
 // UserService registration for UserController DI or add service to the container
 builder.Services.AddScoped<UserServices>();
+builder.Services.AddScoped<SaleService>();
+
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

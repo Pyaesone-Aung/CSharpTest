@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Domain.ServiceLayer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b1d1f26e20fb1214d52abce74c1f280cb7a1f76")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a884fedb0901ada4e3956e2bcfdd91ab62db723")]
 [assembly: System.Reflection.AssemblyProductAttribute("Domain.ServiceLayer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Domain.ServiceLayer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
