@@ -1,8 +1,9 @@
 <Solution>
   <Folder Name="/LayerArchitecture/">
-    <File Path="readme.md" />
+    <File Path="archi_readme.md" />
     <File Path="readme_AsNoTracking.md" />
     <File Path="readme_synchronous vs Asynchronous.md" />
+    <Project Path="C:/Users/Admin/Desktop/New folder (3)/Presentataion_layer_WebApi_JWT/Presentataion_layer(webApi_2)/Presentataion_layer.WebApi_2.csproj" />
     <Project Path="Database_layer(EFcoreDbFirst)/DataAccessLayer.EFcoreDbFirst.csproj" Id="4c4809be-51a7-459c-b979-06c475ed808c" />
     <Project Path="Domain(DAL+BLL)/Domain.ServiceLayer.csproj" Id="b55b4d05-a7fb-4823-95cf-f78e3ed507c7" />
     <Project Path="Presentataion_layer(webApi)/Presentataion_layer.WebApi.csproj" Id="a02a5819-f0ee-40c7-bd7a-231e1e151c0f" />

@@ -1,11 +1,13 @@
 using Domain_Services.Features.SaleFeature;
 using Domain_Services.Models.SaleModels;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using MVC_Testing.Models;
 using System.Diagnostics;
 
 namespace MVC_Testing.Controllers
 {
+    [Authorize]
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;

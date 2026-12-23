@@ -1,0 +1,83 @@
+﻿
+@model LoginRequestModel
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="container">
+    <div class="row justify-content-center align-items-center min-vh-100">
+        <div class="col-md-5 col-lg-4">
+
+            <div class="card shadow border-0 rounded-4">
+                <div class="card-body p-4 p-md-5">
+
+                    <h2 class="text-center fw-bold mb-2">Welcome Back</h2>
+                    <p class="text-center text-muted mb-4">
+                        Please login to your account
+                    </p>
+
+                    <form asp-controller="Login"
+                          asp-action="login"
+                          method="post">
+
+                        @Html.AntiForgeryToken()
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger mb-3">
+                        </div>
+
+                        <!-- Username -->
+                        <div class="mb-3">
+                            <label asp-for="Username"
+                                   class="form-label fw-semibold">
+                                Username
+                            </label>
+
+                            <input asp-for="Username"
+                                   class="form-control form-control-lg"
+                                   placeholder="Enter your username" />
+
+                            <span asp-validation-for="Username"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="mb-3">
+                            <label asp-for="Password"
+                                   class="form-label fw-semibold">
+                                Password
+                            </label>
+
+                            <input asp-for="Password"
+                                   class="form-control form-control-lg"
+                                   placeholder="Enter your password" />
+
+                            <span asp-validation-for="Password"
+                                  class="text-danger">
+                            </span>
+                        </div>
+
+                     
+
+                        
+
+                        <!-- Login Button -->
+                        <button type="submit"
+                                class="btn btn-primary btn-lg w-100">
+                            Login
+                        </button>
+
+                    </form>
+
+                    
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+

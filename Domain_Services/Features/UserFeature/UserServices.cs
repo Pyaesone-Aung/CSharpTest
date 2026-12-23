@@ -22,6 +22,24 @@ public class UserServices
         _db = db;
     }
 
+
+    public async Task<LoginResponeModel> login(LoginRequestModel request)
+    {
+        var user =await _db.TblUsers.FirstOrDefaultAsync(u => u.UserName == request.Username && u.Password == request.Password);
+        if (user is null)
+        {
+            return new LoginResponeModel
+            {
+                IsSuccess = false,
+                Message = "Invalid username or password"
+            };
+        }
+        return new LoginResponeModel
+        {
+            IsSuccess = true,
+            Message = "Login successful"
+        };
+    }
     public async Task<UserListResponseModel> GetUsersAsync(UserListRequestModel request) // also can use like GetUsers,containing async behins it is only a naming system
     {
         try

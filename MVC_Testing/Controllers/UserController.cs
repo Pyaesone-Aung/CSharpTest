@@ -1,9 +1,11 @@
 ﻿using Domain_Services.Features.UserFeature;
 using Domain_Services.Models.UserModels;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace MVC_Testing.Controllers
 {
+    [Authorize("admin")]
     public class UserController : Controller
     {
 
